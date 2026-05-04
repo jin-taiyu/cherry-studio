@@ -25,7 +25,7 @@ import {
 import { allMinApps } from '@renderer/config/minapps'
 import { isFunctionCallingModel, isNotSupportTextDeltaModel, qwenModel, SYSTEM_MODELS } from '@renderer/config/models'
 import { BUILTIN_OCR_PROVIDERS, BUILTIN_OCR_PROVIDERS_MAP, DEFAULT_OCR_PROVIDER } from '@renderer/config/ocr'
-import { TRANSLATE_PROMPT } from '@renderer/config/prompts'
+import { PROMPT_METAPROMPT, TRANSLATE_PROMPT } from '@renderer/config/prompts'
 import { SYSTEM_PROVIDERS } from '@renderer/config/providers'
 import { DEFAULT_SIDEBAR_ICONS } from '@renderer/config/sidebar'
 import db from '@renderer/databases'
@@ -3445,6 +3445,33 @@ const migrateConfig = {
       return state
     } catch (error) {
       logger.error('migrate 208 error', error as Error)
+      return state
+    }
+  },
+  '209': (state: RootState) => {
+    try {
+      if (state.settings) {
+        state.settings.promptMetaprompt ||= PROMPT_METAPROMPT
+
+        if (state.settings.sidebarIcons) {
+          const { visible, disabled } = state.settings.sidebarIcons
+          const hasPromptIcon = visible.includes('prompt') || disabled.includes('prompt')
+
+          if (!hasPromptIcon) {
+            const translateIndex = visible.indexOf('translate')
+            if (translateIndex !== -1) {
+              visible.splice(translateIndex + 1, 0, 'prompt')
+            } else {
+              visible.push('prompt')
+            }
+          }
+        }
+      }
+
+      logger.info('migrate 209 success')
+      return state
+    } catch (error) {
+      logger.error('migrate 209 error', error as Error)
       return state
     }
   }
