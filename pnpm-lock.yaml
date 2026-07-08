@@ -111,6 +111,9 @@ importers:
       '@larksuiteoapi/node-sdk':
         specifier: ^1.59.0
         version: 1.60.0
+      '@libsql/core':
+        specifier: 0.14.0
+        version: 0.14.0
       '@libsql/client':
         specifier: 0.14.0
         version: 0.14.0
@@ -123,15 +126,36 @@ importers:
       '@paymoapp/electron-shutdown-handler':
         specifier: 1.1.2
         version: 1.1.2
+      ansi-regex:
+        specifier: 5.0.1
+        version: 5.0.1
+      bytes:
+        specifier: 3.1.2
+        version: 3.1.2
+      core-util-is:
+        specifier: 1.0.3
+        version: 1.0.3
       cron-parser:
         specifier: ^5.0.8
         version: 5.5.0
+      dunder-proto:
+        specifier: 1.0.1
+        version: 1.0.1
+      ee-first:
+        specifier: 1.1.1
+        version: 1.1.1
+      es-object-atoms:
+        specifier: 1.1.1
+        version: 1.1.1
       express:
         specifier: 5.1.0
         version: 5.1.0
       font-list:
         specifier: 2.0.0
         version: 2.0.0
+      forwarded:
+        specifier: 0.2.0
+        version: 0.2.0
       graceful-fs:
         specifier: 4.2.11
         version: 4.2.11
@@ -141,36 +165,99 @@ importers:
       gray-matter:
         specifier: 4.0.3
         version: 4.0.3
+      iconv-lite:
+        specifier: ^0.6.3
+        version: 0.6.3
+      ipaddr.js:
+        specifier: ^2.2.0
+        version: 2.3.0
+      is-promise:
+        specifier: 4.0.0
+        version: 4.0.0
       jsdom:
         specifier: 26.1.0
         version: 26.1.0
+      math-intrinsics:
+        specifier: 1.1.0
+        version: 1.1.0
+      media-typer:
+        specifier: 1.1.0
+        version: 1.1.0
+      ms:
+        specifier: 2.1.3
+        version: 2.1.3
+      negotiator:
+        specifier: 1.0.0
+        version: 1.0.0
       node-stream-zip:
         specifier: 1.15.0
         version: 1.15.0
+      object-inspect:
+        specifier: 1.13.4
+        version: 1.13.4
       officeparser:
         specifier: 4.2.0
         version: 4.2.0
       os-proxy-config:
         specifier: 1.1.2
         version: 1.1.2
+      path-to-regexp:
+        specifier: 8.3.0
+        version: 8.3.0
       pdf-parse:
         specifier: ^2.4.5
         version: 2.4.5
+      process-nextick-args:
+        specifier: 2.0.1
+        version: 2.0.1
+      punycode:
+        specifier: ^2.3.1
+        version: 2.3.1
+      safer-buffer:
+        specifier: ^2.1.2
+        version: 2.1.2
       selection-hook:
         specifier: 2.0.1
         version: 2.0.1
+      setprototypeof:
+        specifier: 1.2.0
+        version: 1.2.0
       sharp:
         specifier: 0.34.5
         version: 0.34.5
+      side-channel-list:
+        specifier: 1.0.0
+        version: 1.0.0
+      side-channel-map:
+        specifier: 1.0.1
+        version: 1.0.1
+      side-channel-weakmap:
+        specifier: 1.0.2
+        version: 1.0.2
       swagger-ui-express:
         specifier: 5.0.1
         version: 5.0.1(express@5.1.0)
       tesseract.js:
         specifier: 6.0.1
         version: 6.0.1(patch_hash=a131c9f36e950911e9fc548408131145a3e5e53977d67abe5196f6b23b32bb6e)(encoding@0.1.13)
+      toidentifier:
+        specifier: 1.0.1
+        version: 1.0.1
+      tr46:
+        specifier: ^5.1.1
+        version: 5.1.1
       turndown:
         specifier: 7.2.0
         version: 7.2.0
+      unpipe:
+        specifier: 1.0.0
+        version: 1.0.0
+      util-deprecate:
+        specifier: 1.0.2
+        version: 1.0.2
+      wrappy:
+        specifier: 1.0.2
+        version: 1.0.2
       ws:
         specifier: ^8.18.2
         version: 8.20.0
@@ -880,12 +967,6 @@ importers:
       i18next:
         specifier: ^23.11.5
         version: 23.16.8
-      iconv-lite:
-        specifier: ^0.6.3
-        version: 0.6.3
-      ipaddr.js:
-        specifier: ^2.2.0
-        version: 2.3.0
       isbinaryfile:
         specifier: 5.0.4
         version: 5.0.4
