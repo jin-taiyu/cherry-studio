@@ -191,7 +191,7 @@ const sidebarIconKeyMap = {
   store: 'assistants.presets.title',
   paintings: 'paintings.title',
   translate: 'translate.title',
-  prompt: 'prompt.title',
+  prompt: 'title.prompt',
   minapp: 'minapp.title',
   knowledge: 'knowledge.title',
   files: 'files.title',
